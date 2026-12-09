@@ -1,4 +1,4 @@
-# Daily arXiv Candidate Screening - 2026-12-08
+# Daily arXiv Candidate Screening - 2026-12-09
 
 Categories: hep-ph, hep-th
 
